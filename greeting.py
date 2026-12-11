@@ -1,2 +1,2 @@
 def hello(name):
-    return "Привет, " + name + "!"
+    return "Привет, " + name + "! Как дела?"
